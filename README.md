@@ -1,189 +1,116 @@
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/header-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/header-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img width="100%" src="assets/header-light.svg" alt="Emre Üçbudak. Yazılım mühendisliği öğrencisi, .NET backend geliştirici. Altta bir isteğin FlashMediator içindeki yolu: Send, Behavior, HybridCache, Handler, PostgreSQL.">
+</picture>
 
-<!-- Profil başlığı -->
-<div align="center">
+<br>
 
-  <img
-    width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:00C9FF&height=210&section=header&text=Emre%20Üçbudak&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineering%20Student%20%7C%20Full%20Stack%20Developer&descAlignY=58&descSize=18"
-    alt="Emre Üçbudak"
-  />
+Karadeniz Teknik Üniversitesi'nde Yazılım Mühendisliği okuyorum. Ağırlıklı olarak .NET ile backend geliştiriyorum: API'ler, mikroservisler, modüler monolitler ve bunları birbirine bağlayan mesaj kuyrukları. Arayüz gerektiğinde React, .NET MAUI ve Flutter kullanıyorum.
 
-</div>
+**[LinkedIn](https://www.linkedin.com/in/emre-%C3%BC%C3%A7budak-1b5587304/)** &nbsp;·&nbsp; **[Medium](https://medium.com/@emreucbudak1905)** &nbsp;·&nbsp; **[E-posta](mailto:emreucbudak87@gmail.com)** &nbsp;·&nbsp; **[Instagram](https://www.instagram.com/emreucbudak/)**
 
-<br />
+## FlashMediator
 
-<!-- Hakkımda -->
-<h2 align="center">👨‍💻 Hakkımda</h2>
+[![NuGet sürümü](https://img.shields.io/nuget/v/FlashMediator?style=flat-square&label=NuGet&color=D9431E)](https://www.nuget.org/packages/FlashMediator)
+[![NuGet indirme sayısı](https://img.shields.io/nuget/dt/FlashMediator?style=flat-square&label=indirme&color=59636E)](https://www.nuget.org/packages/FlashMediator)
 
-<div align="center">
+CQRS tarzı .NET uygulamaları için yazdığım mediator kütüphanesi. NuGet'te yayında; aşağıdaki Licit ve TaskFlow projeleri de onu kullanıyor. 2.0.3 sürümünde pipeline daha az bellek ayırıyor: tek behavior'lı bir query'de 432 B yerine 184 B.
 
-Modern yazılım mimarileri, performanslı sistemler ve ölçeklenebilir çözümler üzerine çalışan bir  
-<strong>Software Engineering öğrencisi ve Full Stack Developer</strong>'ım.
+```bash
+dotnet add package FlashMediator
+```
 
-Backend geliştirme, veritabanı tasarımı, dağıtık sistemler ve modern kullanıcı arayüzleriyle ilgileniyorum.  
-Öğrenmeyi, üretmeyi ve geliştirdiğim projeleri her geçen gün daha ileri taşımayı seviyorum.
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/benchmark-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/benchmark-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/benchmark-dark.svg">
+  <img width="100%" src="assets/benchmark-light.svg" alt="İstek başına süre, 2.0.1 ve 2.0.3 karşılaştırması. Query, behavior yok: 154 ns yerine 80 ns. Query, 1 behavior: 282 yerine 93. Query, 3 behavior: 374 yerine 169. Command, 1 behavior: 325 yerine 119. L1 cache hit, 1 behavior: 333 yerine 174.">
+</picture>
 
-</div>
+<sub>BenchmarkDotNet, .NET 10, tek makinede ölçüldü. Bellek değerleri ve ayrıntılar <a href="https://github.com/emreucbudak/FlashMediator#benchmark-201-vs-203">FlashMediator README'sinde</a>.</sub>
 
-<br />
+## Projeler
 
-<!-- Teknolojiler -->
-<h2 align="center">🛠️ Teknolojiler ve Araçlar</h2>
+<table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>Vettingo</h3>
+      <p>Aday, işveren ve İK için işe alım platformu. İlan, başvuru, online sınav, mülakat ve teklif tek bir akışta ilerliyor. Backend, YARP gateway arkasında sekiz .NET mikroservisinden oluşuyor; web tarafı Next.js, mobil tarafı React Native.</p>
+      <p>Geliştirmesi sürüyor, kaynak kodu kapalı.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/emreucbudak/LicitAPI">Licit</a></h3>
+      <p>Mikroservis mimarili açık artırma platformu. Yedi servis bir YARP gateway'in arkasında çalışıyor; teklifler SignalR ile canlı akıyor, teklif ve cüzdan servisleri gRPC ile konuşuyor.</p>
+      <p><a href="https://github.com/emreucbudak/LicitAPI">API</a> · <a href="https://github.com/emreucbudak/licit-frontend">Frontend</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/emreucbudak/TaskFlowAPI">TaskFlow</a></h3>
+      <p>Şirket içi görev ve takım yönetimi için SaaS MVP. Sekiz modüllü bir monolit: plan bazlı özellikler, canlı sohbet, Stripe ile abonelik ve pgvector destekli bir asistan.</p>
+      <p><a href="https://github.com/emreucbudak/TaskFlowAPI">API</a> · <a href="https://github.com/emreucbudak/TaskFlowApp">MAUI uygulaması</a> · <a href="https://github.com/emreucbudak/TaskFlow-Landing-Page">Web</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/emreucbudak/DefneAI">DefneAI</a></h3>
+      <p>Terminalde çalışan AI asistanı. Ollama'dan OpenAI'a farklı sağlayıcılarla konuşuyor, dosya ve komut araçlarını kullanıyor; istersen uygulamadan önce onay istiyor, istersen tek başına ilerliyor.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/emreucbudak/ApiWar">ApiWar</a></h3>
+      <p>Kendi API'lerini ve web uygulamalarını test etmek için komut satırı aracı. Yük, rate limit, form ve JWT oturum testlerini çalıştırıp raporluyor. Geliştirmesi sürüyor.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/emreucbudak/HotelReservationApi">Hotel Reservation</a></h3>
+      <p>Onion mimaride otel rezervasyon API'si. Kupon ve puan sistemi, e-posta ile iki adımlı giriş, ödeme sonrası PDF fatura.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/emreucbudak/AssassinBullet">AssassinBullet</a></h3>
+      <p>C# ve Avalonia ile yazdığım masaüstü uygulaması. HTTP isteği, yanıt kontrolü ve veri ayrıştırma adımlarını görsel editörde bloklarla birleştirip eşzamanlı çalıştırıyor.</p>
+    </td>
+  </tr>
+</table>
 
-<h3 align="center">Backend & Database</h3>
+## Teknolojiler
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cpostgres%2Credis%2Crabbitmq%2Cdocker%2Cgit%2Cpostman%2Cts%2Cjs%2Creact%2Cnextjs%2Ctailwind%2Cbootstrap%2Cflutter%2Cdart&perline=8&theme=dark">
+  <img width="400" src="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cpostgres%2Credis%2Crabbitmq%2Cdocker%2Cgit%2Cpostman%2Cts%2Cjs%2Creact%2Cnextjs%2Ctailwind%2Cbootstrap%2Cflutter%2Cdart&perline=8&theme=light" alt="C#, .NET, PostgreSQL, Redis, RabbitMQ, Docker, Git, Postman, TypeScript, JavaScript, React, Next.js, Tailwind CSS, Bootstrap, Flutter, Dart">
+</picture>
 
-  <img width="48" height="48" src="https://skillicons.dev/icons?i=dotnet&theme=dark" alt=".NET" title=".NET" />
-  &nbsp;
-  <img width="48" height="48" src="https://skillicons.dev/icons?i=cs&theme=dark" alt="C#" title="C#" />
-  &nbsp;
-  <img width="48" height="48" src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" title="PostgreSQL" />
-  &nbsp;
-  <img width="48" height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="Microsoft SQL Server" title="Microsoft SQL Server" />
-  &nbsp;
-  <img width="48" height="48" src="https://skillicons.dev/icons?i=redis&theme=dark" alt="Redis" title="Redis" />
-  &nbsp;
-  <img width="48" height="48" src="https://skillicons.dev/icons?i=rabbitmq&theme=dark" alt="RabbitMQ" title="RabbitMQ" />
+<br>
 
-</div>
+Backend tarafında neyi hangi projede kullandım:
 
-<h3 align="center">Frontend & Mobile</h3>
+| | Licit | TaskFlow | Hotel | DefneAI |
+| :-- | :-: | :-: | :-: | :-: |
+| PostgreSQL, EF Core | ● | ● | ● | ● |
+| Redis | ● | ● | ● | |
+| RabbitMQ | ● | ● | ● | |
+| Outbox (CAP) | ● | ● | | |
+| SignalR | ● | ● | | |
+| gRPC, YARP | ● | | | |
+| Semantic Kernel | | ● | | ● |
+| Stripe | ● | ● | ● | |
+| Docker Compose | ● | ● | ● | |
+| FlashMediator | ● | ● | | |
 
-<div align="center">
+## GitHub aktivitesi
 
-  <img width="48" height="48" src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" title="JavaScript" />
-  &nbsp;
-  <img width="48" height="48" src="https://skillicons.dev/icons?i=ts&theme=dark" alt="TypeScript" title="TypeScript" />
-  &nbsp;
-  <img width="48" height="48" src="https://skillicons.dev/icons?i=react&theme=dark" alt="React" title="React" />
-  &nbsp;
-  <img width="48" height="48" src="https://skillicons.dev/icons?i=tailwind&theme=dark" alt="Tailwind CSS" title="Tailwind CSS" />
-  &nbsp;
-  <img width="48" height="48" src="https://skillicons.dev/icons?i=bootstrap&theme=dark" alt="Bootstrap" title="Bootstrap" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=emreucbudak&locale=tr&hide_current_streak=true&hide_border=true&background=00000000&ring=F0633F&fire=F0633F&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=F0633F&sideLabels=E6EDF3&dates=9198A1&stroke=3D444D">
+  <img width="495" src="https://streak-stats.demolab.com?user=emreucbudak&locale=tr&hide_current_streak=true&hide_border=true&background=00000000&ring=D9431E&fire=D9431E&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=D9431E&sideLabels=1F2328&dates=59636E&stroke=D1D9E0" alt="GitHub katkı serisi">
+</picture>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/emreucbudak/emreucbudak/output/snake.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/emreucbudak/emreucbudak/output/snake-light.svg" alt="Katkı grafiğinde ilerleyen yılan animasyonu">
+</picture>
 
-<h3 align="center">DevOps & Tools</h3>
+<br>
 
-<div align="center">
-
-  <img width="48" height="48" src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker" title="Docker" />
-  &nbsp;
-  <img width="48" height="48" src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" title="Git" />
-  &nbsp;
-  <img width="48" height="48" src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" title="GitHub" />
-  &nbsp;
-  <img width="48" height="48" src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="Visual Studio Code" title="Visual Studio Code" />
-  &nbsp;
-  <img width="48" height="48" src="https://skillicons.dev/icons?i=postman&theme=dark" alt="Postman" title="Postman" />
-
-</div>
-
-<br />
-
-<!-- İlgi alanları -->
-<h2 align="center">🎯 Odaklandığım Alanlar</h2>
-
-<div align="center">
-
-`Backend Development` • `RESTful APIs` • `Clean Architecture`  
-`Microservices` • `Database Design` • `Caching`  
-`Message Queues` • `Containerization` • `Mobile Development`
-
-</div>
-
-<br />
-
-<!-- GitHub aktivitesi -->
-<h2 align="center">🔥 GitHub Aktivitesi</h2>
-
-<div align="center">
-
-  <img
-    width="70%"
-    src="https://streak-stats.demolab.com?user=emreucbudak&theme=tokyonight&hide_border=true&background=0D1117"
-    alt="GitHub streak"
-  />
-
-</div>
-
-<br />
-
-<div align="center">
-
-  <img
-    width="90%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=emreucbudak&theme=tokyonight"
-    alt="GitHub contribution summary"
-  />
-
-</div>
-
-<br />
-
-<!-- İletişim -->
-<h2 align="center">🌐 Benimle İletişime Geç</h2>
-
-<div align="center">
-
-  <a href="https://www.linkedin.com/in/emre-%C3%BC%C3%A7budak-1b5587304/">
-    <img
-      src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"
-      alt="LinkedIn"
-    />
-  </a>
-
-  <a href="mailto:emreucbudak87@gmail.com">
-    <img
-      src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"
-      alt="Gmail"
-    />
-  </a>
-
-  <a href="https://medium.com/@emreucbudak1905">
-    <img
-      src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white"
-      alt="Medium"
-    />
-  </a>
-
-  <a href="https://www.instagram.com/emreucbudak/">
-    <img
-      src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"
-      alt="Instagram"
-    />
-  </a>
-
-</div>
-
-<br />
-
-<!-- Contribution animasyonu -->
-<h2 align="center">🐍 Contribution Activity</h2>
-
-<div align="center">
-
-  <img
-    src="https://raw.githubusercontent.com/emreucbudak/emreucbudak/output/snake.svg"
-    alt="GitHub contribution snake animation"
-  />
-
-</div>
-
-<br />
-
-<!-- Alt bölüm -->
-<div align="center">
-
-  <i>"It's only after we've lost everything that we're free to do anything."</i>
-
-  <br /><br />
-
-  <img
-    width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:00C9FF&height=120&section=footer"
-    alt="Footer"
-  />
-
-</div>
+<i>"It's only after we've lost everything that we're free to do anything."</i>
