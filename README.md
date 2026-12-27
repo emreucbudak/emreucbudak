@@ -1,8 +1,8 @@
 <picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/header-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/header-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img width="100%" src="assets/header-light.svg" alt="Emre Üçbudak. Yazılım mühendisliği öğrencisi, .NET backend geliştirici. Altta bir isteğin FlashMediator içindeki yolu: Send, Behavior, HybridCache, Handler, PostgreSQL.">
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/hero-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img width="100%" src="assets/hero-light.svg" alt="Emre Üçbudak. Yazılım mühendisliği öğrencisi, .NET backend geliştirici. Altta bir isteğin FlashMediator içindeki yolu: Send, Behavior, HybridCache, Handler, PostgreSQL.">
 </picture>
 
 <br>
@@ -110,4 +110,9 @@ dotnet add package FlashMediator
 
 <br>
 
-<p align="center"><i>"It's only after we've lost everything that we're free to do anything."</i></p>
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/quote-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/quote-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/quote-dark.svg">
+  <img width="100%" src="assets/quote-light.svg" alt="It's only after we've lost everything that we're free to do anything.">
+</picture>
