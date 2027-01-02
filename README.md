@@ -7,7 +7,7 @@
 
 <br>
 
-<p align="center">Karadeniz Teknik Üniversitesi'nde Yazılım Mühendisliği okuyorum. Ağırlıklı olarak .NET ile backend geliştiriyorum: API'ler, mikroservisler, modüler monolitler ve bunları birbirine bağlayan mesaj kuyrukları. Arayüz gerektiğinde React, .NET MAUI ve Flutter kullanıyorum.</p>
+<p align="center">Karadeniz Teknik Üniversitesi'nde Yazılım Mühendisliği okuyorum. Ağırlıklı olarak .NET ile backend geliştiriyorum: API'ler, mikroservisler, modüler monolitler ve bunları birbirine bağlayan mesaj kuyrukları. Arayüz gerektiğinde React, React Native ve .NET MAUI kullanıyorum.</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/emre-%C3%BC%C3%A7budak-1b5587304/"><img width="48" height="48" src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" title="LinkedIn"></a>
@@ -89,8 +89,8 @@ dotnet add package FlashMediator
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cpostgres%2Credis%2Crabbitmq%2Cdocker%2Cgit%2Cpostman%2Cts%2Cjs%2Creact%2Cnextjs%2Ctailwind%2Cbootstrap%2Cflutter%2Cdart&perline=8&theme=dark">
-  <img width="400" src="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cpostgres%2Credis%2Crabbitmq%2Cdocker%2Cgit%2Cpostman%2Cts%2Cjs%2Creact%2Cnextjs%2Ctailwind%2Cbootstrap%2Cflutter%2Cdart&perline=8&theme=light" alt="C#, .NET, PostgreSQL, Redis, RabbitMQ, Docker, Git, Postman, TypeScript, JavaScript, React, Next.js, Tailwind CSS, Bootstrap, Flutter, Dart">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tech-dark.svg">
+  <img width="400" src="assets/tech-light.svg" alt="C#, .NET, PostgreSQL, Redis, RabbitMQ, Docker, Git, Postman, TypeScript, JavaScript, React, React Native, Next.js, Tailwind CSS, Bootstrap">
 </picture>
 </p>
 
